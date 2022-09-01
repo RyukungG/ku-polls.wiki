@@ -1,4 +1,3 @@
-## Requirements
 * Users can view list of polls that open.
 * Users can select a poll and submit vote to the poll that still open.
    * Users can change his previous vote while a poll is open.
