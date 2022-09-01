@@ -1,4 +1,4 @@
-# ku-polls wiki!
+# KU-polls wiki
 This wiki is for contain detail about KU polls
 
 * [[Vision Statement]]
