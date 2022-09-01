@@ -4,7 +4,7 @@ KU staff and students often want to conduct polls or surveys within KU or a comm
 The most common poll/survey questions are multiple choice, where the poll taker selects from a list of choices. Some poll questions accept a free-form textual response.
 
 ## Vision
-For the KU community who want to conduct surveys and polls within the community, our product is an easy to use web application that allows people to create or participate in polls and surveys, and view or modify one's choice any time during the polling period.
+Our product is an easy-to-use web application that enables members of the KU community who wish to conduct polls and surveys within the community to create them, participate in them, and view or edit their responses at any moment during the polling session.
 
 ## Main Features
 1. An authorized person can create poll or survey questions with multiple choices and a specified start and stop date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
