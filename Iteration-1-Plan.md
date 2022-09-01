@@ -31,7 +31,7 @@ All tasks should be recorded on [Task Board for Iteration 1](https://github.com/
 6. Add CSS styling (Tutorial part 6)
 7. Add at least 2 questions to the application
 
-## Evaluation Criteria
+## Acceptance Criteria
 1. Application runs, displays list of current poll questions.
 2. User can select a poll question, see a list of choices, select a choice, and submit his choice. His selection is added to the "vote" count for the selected choice.
 3. After user submits his choice, application shows vote totals for each answer to a question.
