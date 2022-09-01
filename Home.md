@@ -1,5 +1,5 @@
 # KU-polls wiki
-This wiki is for contain detail about KU polls
+This wiki is for project documentation for KU polls
 
 * [[Vision Statement]]
 
