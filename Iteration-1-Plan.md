@@ -9,6 +9,10 @@ A working web app that displays poll questions, allows a visitor to select a pol
 6. Poll questions and choices are saved to a database.
 7. Poll questions are created using the admin interface (no custom interface yet).
 
+## Milestone
+* Application displays a list of active polls and allows voting on each poll.
+* Application shows total "votes" for each choice in a poll. Results are persistent across restart.
+
 ## Tasks
 All tasks should be recorded on [Task Board for Iteration 1](https://github.com/users/RyukungG/projects/2/views/1).
 
@@ -36,3 +40,5 @@ All tasks should be recorded on [Task Board for Iteration 1](https://github.com/
 6. Application has some CSS styling and text is easy to read.
 7. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
 8. All code committed to Github on iteration1 branch and merged into master.
+
+## Retrospective
