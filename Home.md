@@ -1,8 +1,8 @@
 # ku-polls wiki!
 This wiki is for contain detail about KU polls
 
-*[[Vision Statement]]
+* [[Vision Statement]]
 
-*[[Requirements]]
+* [[Requirements]]
 
-*[[Development Plan]]
+* [[Development Plan]]
