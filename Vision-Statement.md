@@ -1,5 +1,5 @@
 ## Background
-KU staff and students often want to conduct polls or surveys within KU or a community inside of KU. These polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas.
+In KU or a community inside KU, staff and students frequently desire to conduct polls or surveys. These polls and surveys offer information for decision-making, event planning, and discovering people's preferences and viewpoints.
 
 The most common poll/survey questions are multiple choice, where the poll taker selects from a list of choices. Some poll questions accept a free-form textual response.
 
