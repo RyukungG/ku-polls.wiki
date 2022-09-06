@@ -39,3 +39,16 @@ All tasks should be recorded on [Task Board for Iteration 1](https://github.com/
 8. All code committed to Github on iteration1 branch and merged into master.
 
 ## Retrospective
+# What went well
+The first iteration was successfully implemented with all the requirements.
+
+# What didn't go well
+User interface has little detail. 
+
+# What did I learn
+Django is a Python framework that makes it easier to create web sites using Python.
+
+# What to improve
+* Study more about django
+* Study CSS
+* Think more about test case
