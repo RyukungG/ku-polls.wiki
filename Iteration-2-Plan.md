@@ -12,7 +12,8 @@ Exclude sensitive configuration by externalize configuration.
 6. Separate configuration data from code for more security.
 
 ## Milestone
-* 
+* Ending date of a poll is enforced.
+* User can easily return to polls list from any page. Does not need to use browser "Back" button.
 
 ## Tasks
 All tasks should be recorded on [Task Board for Iteration 2](https://github.com/users/RyukungG/projects/2/views/4).
