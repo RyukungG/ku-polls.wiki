@@ -37,13 +37,20 @@ All tasks should be recorded on [Task Board for Iteration 2](https://github.com/
 
 ## Retrospective
 ### What went well
-
+successfully implemented with all the requirements.
+User interface improved from the iteration 1.
+Redirects are offered at appropriate places to improve site navigation.
 
 ### What didn't go well
+As I'm not good at writing HTML, it makes the code look messy and there may be some mistake on web pages.
 
 
 ### What did I learn
+I have learn more a lot of Django,  html, and CSS (how to redirect, template language for Django).
 
 
 ### What to improve
+* Study more about HTML
+* Learn more about templating on Django
+
 
