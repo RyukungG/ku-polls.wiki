@@ -1,5 +1,5 @@
 ## Goal
-
+Add user authentication feature and Change the app from "anyone can vote" to "1 vote per 1 authorized user."
 
 ## Features
 
