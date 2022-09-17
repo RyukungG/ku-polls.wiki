@@ -11,14 +11,22 @@ Add user authentication feature and Change the app from "anyone can vote" to "1 
 
 ## Milestone
 * Users can login and logout.
-* Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll.
+* Logged-in users can vote, but allowed only 1 vote per poll. User can change their vote on a poll.
 
 ## Tasks
 All tasks should be recorded on [Task Board for Iteration 3](https://github.com/users/RyukungG/projects/2/views/5).
-
+1. authenticated user can submit a vote
+2. add login/logout
+3. add user demo
+4. add user can modify vote feature
+5. Write unit tests to test new features.
 
 
 ## Acceptance Criteria
+1. Application can be logged in and logged out.
+2. Only authenticated users can vote and change their votes.
+3. Anyone can view the list of polls and poll results.
+4. Application passes all unit tests.
 
 ## Retrospective
 ### What went well
