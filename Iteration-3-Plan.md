@@ -30,14 +30,13 @@ All tasks should be recorded on [Task Board for Iteration 3](https://github.com/
 
 ## Retrospective
 ### What went well
-
+successfully implemented with all the requirements. Users can login and logout. Authenticated users can vote only 1 vote per poll and they can change they choice after submit.
 
 ### What didn't go well
-
-
+I have problem with radio button and about result of the vote during development. 
 
 ### What did I learn
-
-
+I have learn more a lot of Django
 
 ### What to improve
+* Study more about HTML
