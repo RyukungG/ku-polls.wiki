@@ -36,7 +36,7 @@ successfully implemented with all the requirements. Users can login and logout. 
 I have problem with radio button and about result of the vote during development. 
 
 ### What did I learn
-I have learn more a lot of Django
+I have learn more a lot of Django and HTML
 
 ### What to improve
 * Study more about HTML
