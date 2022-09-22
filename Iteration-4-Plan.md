@@ -14,10 +14,10 @@ All tasks should be recorded on [Task Board for Iteration 4](https://github.com/
 2. Remove the database from git
 3. Implement virtual environment.
 4. Write instructions for installing app from Github including:
-  * install the code from Github
-  * create a virtual environment and install dependencies in it
-  * run migrations
-  * install data from the data fixtures
+   * install the code from Github
+   * create a virtual environment and install dependencies in it
+   * run migrations
+   * install data from the data fixtures
 5. Test installation instructions.
 6. Add “How to Run” instructions that include using the virtual env.
 7. Code cleanup: use flake8 to find coding issues and unused imports.
