@@ -9,7 +9,7 @@ User can installed and run an application.
 * Logged-in users can vote, but allowed only 1 vote per poll. User can change their vote on a poll.
 
 ## Tasks
-All tasks should be recorded on [Task Board for Iteration 3](https://github.com/users/RyukungG/projects/2/views/5).
+All tasks should be recorded on [Task Board for Iteration 4](https://github.com/users/RyukungG/projects/2/views/6).
 1. Create data fixtures for the users and polls data
 2. Remove the database from git
 3. Implement virtual environment.
