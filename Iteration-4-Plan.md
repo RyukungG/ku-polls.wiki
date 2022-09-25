@@ -29,7 +29,7 @@ created data fixtures for recreating databases
 -
 
 ### What did I learn
-I have learn about how to created data fixtures for recreating databases and how to create virtual environment.
+I have learn about how to created data fixtures for recreating databases and how to create virtual environment and the purpose of using virtual environments.
 
 ### What to improve
 -
