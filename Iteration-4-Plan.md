@@ -4,10 +4,6 @@ User can installed and run an application.
 ## Features
 1. Created data fixtures for recreating databases.
 
-## Milestone
-* Users can login and logout.
-* Logged-in users can vote, but allowed only 1 vote per poll. User can change their vote on a poll.
-
 ## Tasks
 All tasks should be recorded on [Task Board for Iteration 4](https://github.com/users/RyukungG/projects/2/views/6).
 1. Create data fixtures for the users and polls data
@@ -27,9 +23,13 @@ All tasks should be recorded on [Task Board for Iteration 4](https://github.com/
 
 ## Retrospective
 ### What went well
+created data fixtures for recreating databases
 
 ### What didn't go well
+-
 
 ### What did I learn
+I have learn about how to created data fixtures for recreating databases and how to create virtual environment.
 
 ### What to improve
+-
